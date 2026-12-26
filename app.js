@@ -19,8 +19,7 @@ const PORTFOLIO_DATA = {
 
   contact: {
     email: "sethimishika19@gmail.com",
-    // Update this placeholder once the exact LinkedIn vanity URL is confirmed
-    linkedinUrl: "https://linkedin.com/in/mishika-sethi",
+    linkedinUrl: "https://www.linkedin.com/in/mishikasethi16",
     resumeUrl: "./Mishika_Sethi_Resume.pdf",
     resumeFilename: "Mishika_Sethi_Resume.pdf",
     heading: "Let's Connect",
