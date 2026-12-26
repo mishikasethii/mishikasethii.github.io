@@ -1,0 +1,8 @@
+.DS_Store
+.idea/
+*.iml
+.impeccable/
+PRODUCT.md
+Mishika_ION 2.pdf
+assets/fonts/dm-serif-*
+assets/fonts/public-sans-*

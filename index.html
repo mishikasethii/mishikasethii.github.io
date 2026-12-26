@@ -1,0 +1,880 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mishika Sethi — FinTech Production Engineer &amp; Technical Analyst</title>
+  <meta name="description" content="Mishika Sethi is a FinTech Production Engineer &amp; Technical Analyst specializing in electronic trading infrastructure, Fixed Income market connectivity, FIX/iLink3 gateways, and Python/Bash/LLaMA production automation." />
+  <meta name="keywords" content="Mishika Sethi, FinTech Production Engineer, Technical Analyst, ION Trading, ION MarketView, Fixed Income, FIX Protocol, CME iLink3, Site Reliability Engineering, Production Operations, Python, Bash, Jenkins, LLaMA" />
+  <meta name="author" content="Mishika Sethi" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0A0D12" id="theme-color-meta" />
+  <meta name="color-scheme" content="dark light" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mishikasethii.github.io/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Mishika Sethi — FinTech Production Engineer &amp; Technical Analyst" />
+  <meta property="og:description" content="3.5 years keeping global Fixed Income electronic trading platforms resilient, automated, and connected across 80+ environments, 8 exchange gateways, and 1,000+ resolved production incidents." />
+  <link rel="canonical" href="https://mishikasethii.github.io/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mishika Sethi — FinTech Production Engineer &amp; Technical Analyst" />
+  <meta name="twitter:description" content="Electronic trading infrastructure, Fixed Income market connectivity (FIX / CME iLink3), and Python/Bash/LLaMA production automation." />
+
+  <!-- Favicon (inline SVG monogram) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A0D12' stroke='%23ffffff' stroke-opacity='0.14'/%3E%3Ctext x='14.5' y='21' text-anchor='middle' font-family='system-ui,sans-serif' font-size='13' font-weight='700' fill='%23F1F5F9'%3EMS%3C/text%3E%3Ccircle cx='25' cy='9' r='2.5' fill='%2310B981'/%3E%3C/svg%3E" />
+
+  <!-- Preload critical self-hosted variable fonts -->
+  <link rel="preload" href="./assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+  <!-- Prevent theme flash before first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('mishika-theme');
+        var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('theme-color-meta');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#F8FAFC' : '#0A0D12');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Structured Data (no personal phone number published) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Mishika Sethi",
+        "jobTitle": "Technical Analyst — Production Engineering",
+        "description": "FinTech Production Engineer & Technical Analyst specializing in electronic trading infrastructure, Fixed Income market connectivity, and production automation.",
+        "email": "mailto:sethimishika19@gmail.com",
+        "sameAs": ["https://linkedin.com/in/mishika-sethi"],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "ION Trading India Pvt. Ltd."
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Kurukshetra University"
+        },
+        "knowsAbout": [
+          "ION MarketView",
+          "Fixed Income Electronic Trading",
+          "FIX Protocol",
+          "CME iLink3",
+          "Production Engineering",
+          "Incident Management",
+          "Python",
+          "Bash",
+          "Jenkins",
+          "Linux",
+          "AWS",
+          "LLaMA"
+        ]
+      }
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand" aria-label="Mishika Sethi — Home">
+        <span class="brand-name">MISHIKA SETHI</span>
+        <span class="brand-tag" aria-hidden="true">// PROD.ENG</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#case-studies" class="nav-link" data-nav="case-studies">Case Studies</a>
+        <a href="#experience" class="nav-link" data-nav="experience">Experience</a>
+        <a href="#stack" class="nav-link" data-nav="stack">Stack</a>
+        <a href="#education" class="nav-link" data-nav="education">Education</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="cmd-trigger"
+          id="cmd-open-btn"
+          aria-label="Open command palette"
+          aria-haspopup="dialog"
+          aria-controls="command-palette"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <span class="cmd-trigger-label">Search</span>
+          <kbd class="kbd" id="cmd-shortcut-kbd">⌘K</kbd>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Toggle dark / light mode"
+        >
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path>
+          </svg>
+        </button>
+
+        <a
+          href="./Mishika_Sethi_Resume.pdf"
+          class="btn btn-secondary btn-sm nav-resume"
+          download="Mishika_Sethi_Resume.pdf"
+          data-resume-link
+        >
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-contact">Contact</a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav class="container mobile-nav-inner" aria-label="Mobile navigation">
+        <a href="#case-studies" class="mobile-nav-link">Case Studies</a>
+        <a href="#experience" class="mobile-nav-link">Experience</a>
+        <a href="#stack" class="mobile-nav-link">Stack</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <div class="mobile-nav-actions">
+          <a href="./Mishika_Sethi_Resume.pdf" class="btn btn-secondary" download="Mishika_Sethi_Resume.pdf" data-resume-link>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
+            </svg>
+            <span>Download Resume</span>
+          </a>
+          <a href="#contact" class="btn btn-primary">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 1 — HERO & TELEMETRY IMPACT STRIP -->
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="status-pill" id="hero-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-text">Systems Operational · Production Engineering &amp; FinTech Ops</span>
+        </div>
+
+        <h1 class="hero-title" id="hero-headline">
+          Keeping Global Electronic Trading Platforms Resilient, Automated, and Connected.
+        </h1>
+
+        <p class="hero-subheadline" id="hero-subheadline">
+          Technical Analyst with 3.5 years of experience in production engineering, Fixed Income market connectivity, and Python/Bash automation for global banking platforms at ION Trading.
+        </p>
+
+        <div class="hero-ctas">
+          <a
+            href="./Mishika_Sethi_Resume.pdf"
+            class="btn btn-primary btn-lg"
+            download="Mishika_Sethi_Resume.pdf"
+            id="hero-resume-btn"
+            data-resume-link
+          >
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
+            </svg>
+            <span>Download Resume (PDF)</span>
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary btn-lg copy-email-btn"
+            data-copy-email
+            id="hero-copy-email"
+          >
+            <svg class="icon icon-sm icon-copy" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <svg class="icon icon-sm icon-check" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m5 12 5 5L20 7"></path>
+            </svg>
+            <span class="copy-label">Copy Email</span>
+          </button>
+
+          <a
+            href="https://linkedin.com/in/mishika-sethi"
+            class="btn btn-ghost btn-lg"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-linkedin-link
+          >
+            <span>LinkedIn</span>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 17 17 7M9 7h8v8"></path>
+            </svg>
+          </a>
+        </div>
+
+        <!-- 4-Column Telemetry Impact Strip -->
+        <div class="telemetry-strip" id="telemetry-strip" aria-label="Key production engineering metrics">
+          <article class="telemetry-card">
+            <div class="telemetry-head">
+              <span class="telemetry-value">80+</span>
+              <span class="telemetry-unit">ENVS</span>
+            </div>
+            <p class="telemetry-desc">Deployed trading environments supported (+ 12 on-prem global client environments across US &amp; EU)</p>
+          </article>
+
+          <article class="telemetry-card">
+            <div class="telemetry-head">
+              <span class="telemetry-value">1,000+</span>
+              <span class="telemetry-unit">RCA</span>
+            </div>
+            <p class="telemetry-desc">Production incidents investigated &amp; resolved across P1/P2 SLAs and root-cause analysis</p>
+          </article>
+
+          <article class="telemetry-card">
+            <div class="telemetry-head">
+              <span class="telemetry-value telemetry-accent">95%</span>
+              <span class="telemetry-unit">AUTO</span>
+            </div>
+            <p class="telemetry-desc">Reduction in manual monitoring dependency via Python &amp; LLaMA intelligent alerting</p>
+          </article>
+
+          <article class="telemetry-card">
+            <div class="telemetry-head">
+              <span class="telemetry-value telemetry-accent">80%</span>
+              <span class="telemetry-unit">STABILITY</span>
+            </div>
+            <p class="telemetry-desc">Fewer post-deployment issues &amp; 55% faster FIX connectivity validation across 8 gateways</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 — FEATURED ARCHITECTURE CASE STUDIES -->
+    <section class="section" id="case-studies" aria-labelledby="case-studies-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="case-studies-heading">Featured Architecture Case Studies</h2>
+          <p class="section-subtitle">
+            Flagship production engineering deliveries spanning multi-venue market connectivity and intelligent observability.
+          </p>
+        </div>
+
+        <div class="case-studies-grid" id="case-studies-container">
+          <!-- Case Study 1 -->
+          <article class="case-card">
+            <div class="case-card-top">
+              <div class="case-card-header">
+                <span class="case-index" aria-hidden="true">CS-01</span>
+                <h3 class="case-title">End-to-End Trading Gateway Implementation &amp; Market Connectivity</h3>
+              </div>
+              <div class="tag-row" aria-label="Technologies and protocols">
+                <span class="mono-tag mono-tag-cyan">ION MarketView</span>
+                <span class="mono-tag mono-tag-cyan">FIX Protocol</span>
+                <span class="mono-tag mono-tag-cyan">CME iLink3</span>
+                <span class="mono-tag">Linux</span>
+                <span class="mono-tag">AWS</span>
+              </div>
+            </div>
+
+            <!-- Inline SVG Architecture Flow Diagram: Trading Gateways -->
+            <figure class="arch-figure">
+              <div class="arch-scroll">
+                <svg class="arch-svg" viewBox="0 0 920 186" role="img" aria-labelledby="svg-cs1-title svg-cs1-desc">
+                  <title id="svg-cs1-title">Trading Gateway and Market Connectivity Flow</title>
+                  <desc id="svg-cs1-desc">Horizontal flow from Trading Desks and ION MarketView over FIX and iLink3 to 8 Hosted Gateways on Linux and AWS, fanning out to futures exchanges CME, Eurex, ICE and liquidity providers Virtu, Jump, BrokerTec, MTS.</desc>
+                  <defs>
+                    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="var(--cyan)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                    </marker>
+                    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="var(--emerald)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                    </marker>
+                  </defs>
+
+                  <!-- Node 1: Trading Desks -->
+                  <g class="svg-node" tabindex="0">
+                    <rect class="node-box" x="14" y="48" width="208" height="90" rx="8" />
+                    <circle class="node-dot node-dot-cyan" cx="30" cy="68" r="3" />
+                    <text class="node-label" x="40" y="71">SOURCE</text>
+                    <text class="node-title" x="30" y="96">Trading Desks</text>
+                    <text class="node-sub" x="30" y="116">ION MarketView · US &amp; EU</text>
+                  </g>
+
+                  <!-- Connector 1 -->
+                  <line class="flow-line flow-cyan" x1="222" y1="93" x2="324" y2="93" marker-end="url(#arrow-cyan)" />
+                  <rect class="edge-pill" x="228" y="61" width="94" height="22" rx="4" />
+                  <text class="edge-label edge-cyan" x="275" y="75.5" text-anchor="middle">FIX / iLink3</text>
+
+                  <!-- Node 2: 8 Hosted Gateways -->
+                  <g class="svg-node" tabindex="0">
+                    <rect class="node-box node-box-accent" x="330" y="38" width="256" height="110" rx="8" />
+                    <circle class="node-dot node-dot-emerald" cx="348" cy="58" r="3" />
+                    <text class="node-label node-label-emerald" x="358" y="61">CONNECTIVITY LAYER</text>
+                    <text class="node-title" x="348" y="88">8 Hosted Gateways</text>
+                    <text class="node-sub" x="348" y="109">Linux · AWS · Regression Checks</text>
+                    <text class="node-meta" x="348" y="130">6+ cross-functional teams aligned</text>
+                  </g>
+
+                  <!-- Branch Connectors to Venues & LPs -->
+                  <path class="flow-line flow-emerald" d="M 586 76 C 620 76, 622 50, 656 50" marker-end="url(#arrow-emerald)" />
+                  <path class="flow-line flow-emerald" d="M 586 110 C 620 110, 622 136, 656 136" marker-end="url(#arrow-emerald)" />
+                  <text class="edge-label" x="622" y="40" text-anchor="middle">FUTURES</text>
+                  <text class="edge-label" x="622" y="157" text-anchor="middle">CASH / LP</text>
+
+                  <!-- Node 3a: Exchanges -->
+                  <g class="svg-node" tabindex="0">
+                    <rect class="node-box" x="662" y="16" width="244" height="68" rx="8" />
+                    <text class="node-label" x="680" y="37">EXCHANGES</text>
+                    <text class="node-title-sm" x="680" y="60">CME · Eurex · ICE</text>
+                  </g>
+
+                  <!-- Node 3b: Liquidity Providers -->
+                  <g class="svg-node" tabindex="0">
+                    <rect class="node-box" x="662" y="102" width="244" height="68" rx="8" />
+                    <text class="node-label" x="680" y="123">LIQUIDITY PROVIDERS</text>
+                    <text class="node-title-sm" x="680" y="146">Virtu · Jump · BrokerTec · MTS</text>
+                  </g>
+                </svg>
+              </div>
+              <figcaption class="arch-caption">End-to-end FIX &amp; CME iLink3 connectivity topology across hosted Linux / AWS trading gateways.</figcaption>
+            </figure>
+
+            <div class="case-body">
+              <div class="case-detail">
+                <h4 class="detail-heading">Context &amp; Scope</h4>
+                <p>Led end-to-end implementation of 8 ION trading gateways across hosted platforms covering major futures exchanges (<strong>ICE, Eurex, CME</strong>), cash markets, and liquidity providers (<strong>Virtu, Jump, BrokerTec, MTS</strong>).</p>
+              </div>
+              <div class="case-detail">
+                <h4 class="detail-heading">Execution</h4>
+                <p>Coordinated across 6+ cross-functional teams (Market, Exchange, Network, Infrastructure, Windows, and Citrix) to deliver gateway rollouts, regression checks, and end-to-end FIX connectivity validation with trading desks.</p>
+              </div>
+            </div>
+
+            <div class="outcome-row" aria-label="Case study outcome metrics">
+              <span class="outcome-pill"><strong>55% faster</strong> connectivity validation</span>
+              <span class="outcome-pill"><strong>80% fewer</strong> post-deployment issues</span>
+              <span class="outcome-pill"><strong>8 gateways</strong> live across futures &amp; cash venues</span>
+            </div>
+          </article>
+
+          <!-- Case Study 2 -->
+          <article class="case-card">
+            <div class="case-card-top">
+              <div class="case-card-header">
+                <span class="case-index" aria-hidden="true">CS-02</span>
+                <h3 class="case-title">Automated Production Monitoring &amp; Intelligent Alerting</h3>
+              </div>
+              <div class="tag-row" aria-label="Technologies and tooling">
+                <span class="mono-tag mono-tag-cyan">Python</span>
+                <span class="mono-tag mono-tag-cyan">Bash</span>
+                <span class="mono-tag">Jenkins</span>
+                <span class="mono-tag mono-tag-cyan">LLaMA</span>
+                <span class="mono-tag">Microsoft Teams</span>
+              </div>
+            </div>
+
+            <!-- Inline SVG Architecture Flow Diagram: Monitoring Pipeline -->
+            <figure class="arch-figure">
+              <div class="arch-scroll">
+                <svg class="arch-svg" viewBox="0 0 920 156" role="img" aria-labelledby="svg-cs2-title svg-cs2-desc">
+                  <title id="svg-cs2-title">Automated Monitoring and Intelligent Alerting Pipeline</title>
+                  <desc id="svg-cs2-desc">Pipeline from Trading Services and Logs to Python/Bash Jenkins health-check jobs, into LLaMA Sentiment Classifier, routing structured alerts to MS Teams and Outlook.</desc>
+                  <defs>
+                    <marker id="arrow-cyan-2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="var(--cyan)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                    </marker>
+                    <marker id="arrow-emerald-2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="var(--emerald)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                    </marker>
+                  </defs>
+
+                  <!-- Stage 1 -->
+                  <g class="svg-node" tabindex="0">
+                    <rect class="node-box" x="14" y="34" width="194" height="88" rx="8" />
+                    <circle class="node-dot node-dot-cyan" cx="30" cy="54" r="3" />
+                    <text class="node-label" x="40" y="57">INGEST</text>
+                    <text class="node-title-sm" x="30" y="81">Trading Services</text>
+                    <text class="node-sub" x="30" y="101">&amp; Production Logs</text>
+                  </g>
+
+                  <line class="flow-line flow-cyan" x1="208" y1="78" x2="238" y2="78" marker-end="url(#arrow-cyan-2)" />
+
+                  <!-- Stage 2 -->
+                  <g class="svg-node" tabindex="0">
+                    <rect class="node-box" x="244" y="34" width="198" height="88" rx="8" />
+                    <circle class="node-dot node-dot-cyan" cx="260" cy="54" r="3" />
+                    <text class="node-label" x="270" y="57">ORCHESTRATE</text>
+                    <text class="node-title-sm" x="260" y="81">Python / Bash</text>
+                    <text class="node-sub" x="260" y="101">+ Jenkins Jobs</text>
+                  </g>
+
+                  <line class="flow-line flow-cyan" x1="442" y1="78" x2="472" y2="78" marker-end="url(#arrow-cyan-2)" />
+
+                  <!-- Stage 3 -->
+                  <g class="svg-node" tabindex="0">
+                    <rect class="node-box node-box-accent" x="478" y="34" width="198" height="88" rx="8" />
+                    <circle class="node-dot node-dot-emerald" cx="494" cy="54" r="3" />
+                    <text class="node-label node-label-emerald" x="504" y="57">CLASSIFY</text>
+                    <text class="node-title-sm" x="494" y="81">LLaMA Sentiment</text>
+                    <text class="node-sub" x="494" y="101">Anomaly Classifier</text>
+                  </g>
+
+                  <line class="flow-line flow-emerald" x1="676" y1="78" x2="706" y2="78" marker-end="url(#arrow-emerald-2)" />
+
+                  <!-- Stage 4 -->
+                  <g class="svg-node" tabindex="0">
+                    <rect class="node-box" x="712" y="34" width="194" height="88" rx="8" />
+                    <circle class="node-dot node-dot-emerald" cx="728" cy="54" r="3" />
+                    <text class="node-label node-label-emerald" x="738" y="57">DISPATCH</text>
+                    <text class="node-title-sm" x="728" y="81">MS Teams &amp; Outlook</text>
+                    <text class="node-sub" x="728" y="101">Automated Alerts</text>
+                  </g>
+                </svg>
+              </div>
+              <figcaption class="arch-caption">Automated multi-environment health-check pipeline with LLaMA anomaly classification and dual-channel dispatch.</figcaption>
+            </figure>
+
+            <div class="case-body">
+              <div class="case-detail">
+                <h4 class="detail-heading">Context &amp; Scope</h4>
+                <p>Eliminated high-touch manual health checks and noisy incident triage across multi-environment trading infrastructure.</p>
+              </div>
+              <div class="case-detail">
+                <h4 class="detail-heading">Execution</h4>
+                <p>Engineered Python and Bash health-check workflows orchestrated via Jenkins, integrating <strong>LLaMA-based sentiment analysis</strong> to classify operational anomalies and automatically route structured alerts to <strong>Microsoft Teams</strong> and <strong>Outlook</strong>.</p>
+              </div>
+            </div>
+
+            <div class="outcome-row" aria-label="Case study outcome metrics">
+              <span class="outcome-pill"><strong>95% reduction</strong> in manual monitoring dependency</span>
+              <span class="outcome-pill"><strong>Automated</strong> multi-channel alerting (Teams &amp; Outlook)</span>
+              <span class="outcome-pill"><strong>Faster triage</strong> via AI-assisted anomaly classification</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 — PROFESSIONAL EXPERIENCE (Interactive Filter) -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="experience-heading">Professional Experience</h2>
+          <p class="section-subtitle">
+            Filter operational responsibilities across capital markets, incident SLAs, release automation, and mentorship.
+          </p>
+        </div>
+
+        <article class="experience-panel">
+          <div class="experience-header">
+            <div class="experience-role-block">
+              <h3 class="experience-role">Technical Analyst</h3>
+              <p class="experience-company"><strong>ION Trading India Pvt. Ltd.</strong> · Noida, India</p>
+            </div>
+            <div class="experience-meta">
+              <span class="mono-date">July 2023 – Present</span>
+              <span class="mono-duration">3.5 yrs</span>
+            </div>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter experience responsibilities" id="experience-filters">
+            <button type="button" class="filter-pill is-active" data-filter="All" aria-pressed="true">
+              <span>All</span><span class="filter-count">7</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="Capital Markets" aria-pressed="false">
+              <span>Capital Markets</span><span class="filter-count">1</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="Incident & Prod Ops" aria-pressed="false">
+              <span>Incident &amp; Prod Ops</span><span class="filter-count">3</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="Automation & Releases" aria-pressed="false">
+              <span>Automation &amp; Releases</span><span class="filter-count">2</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="Leadership" aria-pressed="false">
+              <span>Leadership</span><span class="filter-count">1</span>
+            </button>
+          </div>
+
+          <ul class="experience-list" id="experience-list" aria-live="polite">
+            <li class="exp-item" data-category="Incident & Prod Ops">
+              <div class="exp-tags">
+                <span class="cat-badge">Incident &amp; Prod Ops</span>
+              </div>
+              <p class="exp-text">Supported mission-critical trading platforms across <strong>80+ deployed environments</strong> and <strong>12 on-premises client environments</strong> spanning US and European markets.</p>
+            </li>
+            <li class="exp-item" data-category="Incident & Prod Ops">
+              <div class="exp-tags">
+                <span class="cat-badge">Incident &amp; Prod Ops</span>
+                <span class="incident-badge">P1 / P2 SLA</span>
+              </div>
+              <p class="exp-text">Investigated <strong>1,000+ production incidents</strong> across ION components, managing <strong>P1/P2 escalations</strong>, SLA commitments, trading-impact prioritization, and client-facing Root Cause Analysis (RCA).</p>
+            </li>
+            <li class="exp-item" data-category="Incident & Prod Ops">
+              <div class="exp-tags">
+                <span class="cat-badge">Incident &amp; Prod Ops</span>
+              </div>
+              <p class="exp-text">Analyzed production logs and application telemetry using <strong>Linux utilities (<code>grep</code>, <code>awk</code>, <code>tail</code>)</strong>, <strong>Kibana</strong>, and <strong>SQL</strong> to diagnose anomalies and validate trade and post-trade data.</p>
+            </li>
+            <li class="exp-item" data-category="Capital Markets">
+              <div class="exp-tags">
+                <span class="cat-badge cat-badge-cyan">Capital Markets</span>
+              </div>
+              <p class="exp-text">Operated across Fixed Income and electronic trading workflows including <strong>Rates, Credit, Bonds, RFQs, pricing, quoting, trade management, and auto-hedging</strong>.</p>
+            </li>
+            <li class="exp-item" data-category="Automation & Releases">
+              <div class="exp-tags">
+                <span class="cat-badge cat-badge-emerald">Automation &amp; Releases</span>
+              </div>
+              <p class="exp-text">Built automated <strong>Python/Bash health checks</strong>, <strong>Jenkins monitoring jobs</strong>, and operational alerts to eliminate repetitive toil.</p>
+            </li>
+            <li class="exp-item" data-category="Automation & Releases">
+              <div class="exp-tags">
+                <span class="cat-badge cat-badge-emerald">Automation &amp; Releases</span>
+              </div>
+              <p class="exp-text">Led production deployments, configuration changes, weekend patching, regression testing, and end-to-end market connectivity validation with trading desks.</p>
+            </li>
+            <li class="exp-item" data-category="Leadership">
+              <div class="exp-tags">
+                <span class="cat-badge">Leadership</span>
+              </div>
+              <p class="exp-text">Authored operational runbooks and RCA documentation in <strong>Jira</strong> and <strong>Confluence</strong>; trained and mentored <strong>5 new joiners</strong> on Fixed Income fundamentals, MarketView architecture, and D2D/D2C connectivity.</p>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 4 — TECHNICAL STACK & DOMAIN MATRIX (Bento Grid) -->
+    <section class="section" id="stack" aria-labelledby="stack-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="stack-heading">Technical Stack &amp; Domain Matrix</h2>
+          <p class="section-subtitle">
+            Core electronic trading domain fluency paired with Linux systems, observability, and automation engineering.
+          </p>
+        </div>
+
+        <div class="stack-grid" id="stack-container">
+          <!-- Featured Card: Capital Markets & Trading -->
+          <article class="stack-card stack-card-featured">
+            <div class="stack-card-head">
+              <span class="stack-icon stack-icon-cyan" aria-hidden="true">
+                <svg class="icon icon-sm" viewBox="0 0 24 24">
+                  <path d="M3 17l6-6 4 4 8-8"></path>
+                  <path d="M14 7h7v7"></path>
+                </svg>
+              </span>
+              <h3 class="stack-title">Capital Markets &amp; Trading</h3>
+              <span class="core-badge">Core Domain</span>
+            </div>
+            <ul class="pill-list" aria-label="Capital Markets and Trading skills">
+              <li class="stack-pill stack-pill-accent">ION MarketView</li>
+              <li class="stack-pill stack-pill-accent">Fixed Income</li>
+              <li class="stack-pill">MMI</li>
+              <li class="stack-pill">PXE</li>
+              <li class="stack-pill">RefData</li>
+              <li class="stack-pill">D2D / D2C</li>
+              <li class="stack-pill stack-pill-accent">FIX</li>
+              <li class="stack-pill stack-pill-accent">CME iLink3</li>
+              <li class="stack-pill">MiFID II</li>
+              <li class="stack-pill">Rates</li>
+              <li class="stack-pill">Credit</li>
+              <li class="stack-pill">Bonds</li>
+              <li class="stack-pill">RFQ</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg class="icon icon-sm" viewBox="0 0 24 24">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </span>
+              <h3 class="stack-title">Production Operations</h3>
+            </div>
+            <ul class="pill-list" aria-label="Production Operations skills">
+              <li class="stack-pill">Incident Management</li>
+              <li class="stack-pill">P1 / P2 Escalations</li>
+              <li class="stack-pill">RCA</li>
+              <li class="stack-pill">Log Analysis</li>
+              <li class="stack-pill">ITIL / ITSM</li>
+              <li class="stack-pill">SLA Management</li>
+              <li class="stack-pill">Release Management</li>
+              <li class="stack-pill">Troubleshooting</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg class="icon icon-sm" viewBox="0 0 24 24">
+                  <path d="m8 9-4 3 4 3m8-6 4 3-4 3m-5 4 2-14"></path>
+                </svg>
+              </span>
+              <h3 class="stack-title">Programming &amp; Scripting</h3>
+            </div>
+            <ul class="pill-list" aria-label="Programming and Scripting skills">
+              <li class="stack-pill">Python</li>
+              <li class="stack-pill">Bash / Shell</li>
+              <li class="stack-pill">SQL</li>
+              <li class="stack-pill">Java</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg class="icon icon-sm" viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="6" rx="2"></rect>
+                  <rect x="3" y="14" width="18" height="6" rx="2"></rect>
+                  <circle cx="7" cy="7" r="1"></circle>
+                  <circle cx="7" cy="17" r="1"></circle>
+                </svg>
+              </span>
+              <h3 class="stack-title">Infrastructure &amp; Systems</h3>
+            </div>
+            <ul class="pill-list" aria-label="Infrastructure and Systems skills">
+              <li class="stack-pill">Linux</li>
+              <li class="stack-pill">AWS</li>
+              <li class="stack-pill">Docker</li>
+              <li class="stack-pill">Process Monitoring</li>
+              <li class="stack-pill">Service Management</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg class="icon icon-sm" viewBox="0 0 24 24">
+                  <path d="M22 12h-4l-3 7-4-14-3 7H2"></path>
+                </svg>
+              </span>
+              <h3 class="stack-title">Monitoring &amp; Automation</h3>
+            </div>
+            <ul class="pill-list" aria-label="Monitoring and Automation skills">
+              <li class="stack-pill">Kibana</li>
+              <li class="stack-pill">Grafana</li>
+              <li class="stack-pill">Jenkins</li>
+              <li class="stack-pill">Operational Alerting</li>
+              <li class="stack-pill">LLaMA</li>
+              <li class="stack-pill">Automation</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg class="icon icon-sm" viewBox="0 0 24 24">
+                  <circle cx="6" cy="6" r="2.5"></circle>
+                  <circle cx="18" cy="6" r="2.5"></circle>
+                  <circle cx="6" cy="18" r="2.5"></circle>
+                  <path d="M6 8.5v7M8.5 6H15.5M18 8.5a6.5 6.5 0 0 1-6.5 6.5H8.5"></path>
+                </svg>
+              </span>
+              <h3 class="stack-title">Tooling &amp; Workflows</h3>
+            </div>
+            <ul class="pill-list" aria-label="Tooling and Workflows skills">
+              <li class="stack-pill">Git</li>
+              <li class="stack-pill">Nexus</li>
+              <li class="stack-pill">REST APIs</li>
+              <li class="stack-pill">Postman</li>
+              <li class="stack-pill">Jira</li>
+              <li class="stack-pill">Confluence</li>
+              <li class="stack-pill">CI/CD</li>
+              <li class="stack-pill">SDLC</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 — EDUCATION, MENTORSHIP & CONTACT FOOTER -->
+    <section class="section section-alt" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="education-heading">Education &amp; Mentorship</h2>
+        </div>
+
+        <div class="split-grid" id="edu-mentorship-container">
+          <article class="info-card">
+            <div class="info-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg class="icon icon-sm" viewBox="0 0 24 24">
+                  <path d="M22 10 12 5 2 10l10 5 10-5Z"></path>
+                  <path d="M6 12v5c3 2.5 9 2.5 12 0v-5"></path>
+                </svg>
+              </span>
+              <span class="mono-date">2019 – 2023</span>
+            </div>
+            <h3 class="info-title">B.Tech in Computer Science</h3>
+            <p class="info-subtitle">Kurukshetra University, Kurukshetra, India</p>
+            <div class="info-footer">
+              <span class="cgpa-badge">CGPA: 9.04 / 10</span>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card-head">
+              <span class="stack-icon stack-icon-emerald" aria-hidden="true">
+                <svg class="icon icon-sm" viewBox="0 0 24 24">
+                  <circle cx="9" cy="8" r="3.5"></circle>
+                  <path d="M2.5 20a6.5 6.5 0 0 1 13 0"></path>
+                  <circle cx="17" cy="9.5" r="2.5"></circle>
+                  <path d="M16.5 20a5 5 0 0 1 5-4.5"></path>
+                </svg>
+              </span>
+              <span class="mono-date">ION Trading</span>
+            </div>
+            <h3 class="info-title">Mentorship &amp; Knowledge Sharing</h3>
+            <p class="info-body">
+              Trained and mentored <strong>5 engineers</strong> on Fixed Income fundamentals, <strong>ION MarketView</strong> architecture, and D2D/D2C connectivity, alongside authoring operational runbooks and incident RCA documentation in <strong>Confluence</strong> and <strong>Jira</strong>.
+            </p>
+          </article>
+        </div>
+
+        <!-- Minimal Contact CTA Panel (NO phone number published) -->
+        <div class="contact-panel" id="contact" aria-labelledby="contact-heading">
+          <div class="contact-copy">
+            <h2 class="contact-title" id="contact-heading">Let&apos;s Connect</h2>
+            <p class="contact-subtext">
+              Open to discussions on Production Engineering, SRE, Technical Operations, and FinTech Infrastructure roles.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <div class="email-chip">
+              <a href="mailto:sethimishika19@gmail.com" class="email-link" data-email-link>sethimishika19@gmail.com</a>
+              <button
+                type="button"
+                class="email-copy-inline copy-email-btn"
+                data-copy-email
+                aria-label="Copy email address sethimishika19@gmail.com"
+              >
+                <svg class="icon icon-sm icon-copy" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <svg class="icon icon-sm icon-check" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m5 12 5 5L20 7"></path>
+                </svg>
+                <span class="copy-label">Copy</span>
+              </button>
+            </div>
+            <div class="contact-btn-row">
+              <a
+                href="https://linkedin.com/in/mishika-sethi"
+                class="btn btn-secondary"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-linkedin-link
+              >
+                <span>LinkedIn Profile</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8"></path>
+                </svg>
+              </a>
+              <a
+                href="./Mishika_Sethi_Resume.pdf"
+                class="btn btn-primary"
+                download="Mishika_Sethi_Resume.pdf"
+                data-resume-link
+              >
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
+                </svg>
+                <span>Download Resume (PDF)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" id="footer-copy">&copy; 2026 Mishika Sethi</p>
+      <p class="footer-meta" id="footer-meta">Built for reliability &amp; speed</p>
+    </div>
+  </footer>
+
+  <!-- Command Palette Dialog (Cmd+K / Ctrl+K) -->
+  <div class="palette-backdrop" id="command-palette" role="dialog" aria-modal="true" aria-labelledby="palette-label" hidden>
+    <div class="palette-dialog">
+      <div class="palette-input-row">
+        <svg class="icon palette-search-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <label id="palette-label" for="palette-input" class="sr-only">Command palette search</label>
+        <input
+          type="text"
+          id="palette-input"
+          class="palette-input"
+          placeholder="Jump to section, copy email, download resume…"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button type="button" class="kbd palette-esc" id="palette-close-btn" aria-label="Close command palette">ESC</button>
+      </div>
+      <ul class="palette-list" id="palette-list" role="listbox" aria-label="Available commands"></ul>
+      <div class="palette-footer" aria-hidden="true">
+        <span><kbd class="kbd">↑</kbd> <kbd class="kbd">↓</kbd> Navigate</span>
+        <span><kbd class="kbd">↵</kbd> Select</span>
+        <span><kbd class="kbd">ESC</kbd> Close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback region -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden>
+    <svg class="icon icon-sm toast-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="m5 12 5 5L20 7"></path>
+    </svg>
+    <span id="toast-message">Copied to clipboard</span>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
